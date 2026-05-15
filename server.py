@@ -1,5 +1,5 @@
 from fastmcp import FastMCP
-from parser import load_positions
+from portfolio_parser import load_positions
 
 mcp = FastMCP("portfolio")
 

@@ -3,16 +3,11 @@ name = "financemcp"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "mcp",
     "fastmcp",
-]
-
-[project.optional-dependencies]
-dashboard = [
-    "fastapi",
-    "uvicorn[standard]",
+    "mcp",
 ]
 
 [build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
+requires = ["setuptools"]
+build-backend = "setuptools.backends.legacy:build"
+
